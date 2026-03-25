@@ -49,7 +49,7 @@ public class Main {
 
         }
         System.out.println("Количество дней равно " + days + " !");
-        // Задание 4
+        //Задание 4
         System.out.println("Задание номер 4");
         int month = 0;
         double total = 0;
