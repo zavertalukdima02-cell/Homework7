@@ -1,13 +1,13 @@
 public class Main {
     public static void main(String[] args) {
-        // Задание 1
+        //Задание 1
         System.out.println("Задание номер 1");
         int firstFriday = 5;
         for (int i = 1; i <= 31; i++) {
             if (i % 7 == 0)
                 System.out.println("Сегодня пятница " + i + ".06.2021. Необходимо подготовить отчет");
         }
-        // Задание 2
+        //Задание 2
         System.out.println("Задание номер 2");
         int distance = 42195;
         int meters = 500;
@@ -26,7 +26,7 @@ public class Main {
             System.out.println("Держись осталось " + distance1 + " метров!");
         }
         System.out.println("Гонка закончилась!");
-        // Задание 3
+        //Задание 3
         System.out.println("Задание номер 3");
         int money = 10_000;
         int day = 0;
@@ -49,7 +49,7 @@ public class Main {
 
         }
         System.out.println("Количество дней равно " + days + " !");
-        //Задание 4
+        // Задание 4
         System.out.println("Задание номер 4");
         int month = 0;
         double total = 0;
@@ -64,7 +64,7 @@ public class Main {
             if (total >= 12_000_000) {
                 break;
             }
-            // Задание 5
+            //Задание 5
             System.out.println("Задание номер 5");
 
             int charge = 20;
